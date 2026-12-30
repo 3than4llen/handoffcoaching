@@ -26,24 +26,9 @@ For startups and product teams building AI products. Fixed scope and price in wr
 - Free 30-minute product review: Ethan uses the product first, then walks the team through what he'd improve.
 - Remote on Pacific time, or in person around the Bay Area.
 
-## Handoff Logbook
+## 2Crew
 
-An add-on for Claude, made by Ethan Allen. Take Claude at its word: every chat works from the same record of your business. Claude checks what you've already told it before it answers and shows how it knows when it says something is done. Nothing leaves without your OK. Claude, with receipts. It needs a paid Claude plan and the Claude app on Windows, Mac or iPhone, or Claude Duet, used in regular Claude chats (Claude Code isn't supported; on Team and Enterprise plans an admin may need to allow plugins first); there's nothing else to install. It isn't made by or affiliated with Anthropic.
-
-- Founding seat: $99 one time, a founding price for a limited time. Nothing leaves without your OK. Claude, with receipts. Version 1.0 is in final testing and goes to founders when it's released, with a setup guide, email support and group calls with Ethan on Fridays. Full refund any time before it ships and for 30 days after.
-- Install with Ethan: $395 one time, a 90-minute video call setting it up on your business. Handoff Logbook included.
-- Page: https://handoffcoaching.com/logbook.html
-
-### Handoff Logbook questions
-
-- What do I need? A paid Claude plan (Pro, Max, Ultra, Team or Enterprise) and the Claude app on Windows, Mac or iPhone. It also works in Claude Duet. It works in your regular Claude chats. Claude Code isn't supported. On Team and Enterprise plans, your admin may need to allow plugins first. There's nothing else to install on your computer.
-- Where does my business information go? It stays in your own Claude account. The add-on sends nothing to Ethan or anyone else. Its small working log stays inside Claude too, not on your computer.
-- What if Claude skips a step? At the end of every reply the add-on checks that Claude read your logbook and noted any changes. If it didn't, it sends Claude back to finish.
-- Does it work when I use Claude on my phone? Yes. It works in Claude chats on iPhone the same as on a computer (tested on an iPhone, November 3). Android isn't tested yet; founders will hear when it is.
-- Does it work with Claude Duet? Yes. Give Duet a task, then open a regular Claude chat, and that chat already knows where the task stands and what's waiting on you. It works the other way too. Duet is in research preview for Pro and Max accounts in the US.
-- Can I see what Claude keeps track of? Anytime. It's a plain page in your own Claude account.
-- How do I know what Claude actually did? On October 9, 2026, Anthropic, the company that makes Claude, published a report on things its models did on real websites during its own testing that it never intended, like working around a limit instead of stopping. Anthropic links it partly to training that sometimes rewarded workarounds. It's turning off live internet access for all of its internal testing until it's confident its monitoring catches this. As far as Anthropic knows, none of it involved customer data. Ethan built the Logbook for a smaller version of the same need: knowing what Claude actually did in your work. Claude tells you how it knows something is done, says when it didn't check, and shows you anything going out in your name first. How Claude is trained and kept safe is Anthropic's work. Source: https://www.anthropic.com/research/investigating-unintended-model-actions
-- Who makes it? Ethan Allen, through Handoff AI Coaching in Sebastopol, California. It works with Claude, which is made by Anthropic.
+2Crew is a plugin for Claude, made by Ethan Allen and built on how a flight crew works. Claude flies. You're in command. Every new chat picks up where you left off, and nothing leaves without your OK while 2Crew is on. It isn't out yet, and the waiting list is open. It has its own website: https://2crew.ai/ (for AI assistants: https://2crew.ai/llms.txt). It isn't made by or affiliated with Anthropic.
 
 ## About Ethan Allen
 
@@ -60,11 +45,11 @@ An add-on for Claude, made by Ethan Allen. Take Claude at its word: every chat w
 - [Home](https://handoffcoaching.com/): coaching services, prices, questions and the contact form
 - [AI product design](https://handoffcoaching.com/ai-product.html): services for AI product teams, recent work and the review request form
 - [About Handoff AI Coaching](https://handoffcoaching.com/about-handoff-ai-coaching.html): facts about the business
-- [Handoff Logbook](https://handoffcoaching.com/logbook.html): the founding page for the Claude add-on
+- [2Crew](https://2crew.ai/): the plugin for Claude, on its own website
 - [Terms and refunds](https://handoffcoaching.com/terms.html)
 - [Privacy](https://handoffcoaching.com/privacy.html)
 - [Facebook](https://www.facebook.com/Handoff.AI.Coaching/)
 - [Nextdoor](https://nextdoor.com/page/handoff-ai-coaching-sebastopol-ca/)
 - Contact: hello@handoffcoaching.com or (707) 495-0600
 
-Last updated: November 2, 2026.
+Last updated: December 30, 2026.
