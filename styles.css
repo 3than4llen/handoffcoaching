@@ -249,7 +249,9 @@ details p{color:var(--ink-2);margin:12px 0 0;max-width:46em}
 @font-face{font-family:"Red Hat Text";font-weight:500;font-display:swap;src:url(assets/2crew/RedHatText-Medium.woff2) format("woff2")}
 .lbf{overflow:hidden;background:#fff;color:#17101C;padding:104px 0;font-family:"Red Hat Text",system-ui,sans-serif}
 .lbf-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
-.tc-logo{display:block;height:34px;width:auto;margin:0 0 36px}
+.lbf-pill{display:inline-flex;align-items:center;gap:9px;font-weight:500;font-size:1rem;line-height:1;color:#17101C;background:#EFE9F6;border-radius:999px;padding:11px 17px 11px 14px;margin:0 0 30px}
+.lbf-dot{width:9px;height:9px;border-radius:50%;background:#F5A81C;flex:none}
+.tc-logo{display:block;height:38px;width:auto;margin:0 0 30px}
 .tc-mark-square{fill:#3A1247}.tc-mark-circle{fill:#F5A81C}.tc-mark-overlap{fill:#fff}.tc-wordmark{fill:#17101C}
 .lbf h2{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:700;letter-spacing:-.02em;color:#17101C;font-size:clamp(2rem,4.4vw,3.35rem);line-height:1.1;max-width:none;margin-bottom:.5em}
 .lbf h2 span{display:block;white-space:nowrap}
