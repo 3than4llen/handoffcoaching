@@ -28,7 +28,7 @@ For startups and product teams building AI products. Fixed scope and price in wr
 
 ## 2Crew
 
-2Crew is a plugin for Claude, made by Ethan Allen and built on how a flight crew works. Claude flies. You're in command. Every new chat picks up where you left off, and nothing leaves without your OK while 2Crew is on. It isn't out yet, and the waiting list is open. It has its own website: https://2crew.ai/ (for AI assistants: https://2crew.ai/llms.txt). It isn't made by or affiliated with Anthropic.
+2Crew is a plugin for Claude, made by Ethan Allen and built on how a flight crew works. Claude's flying. You're in command. Every new chat picks up where you left off, and nothing leaves without your OK while 2Crew is on. It isn't out yet, and the waiting list is open. It has its own website: https://2crew.ai/ (for AI assistants: https://2crew.ai/llms.txt). It isn't made by or affiliated with Anthropic.
 
 ## About Ethan Allen
 
