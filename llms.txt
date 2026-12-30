@@ -46,7 +46,6 @@ For startups and product teams building AI products. Fixed scope and price in wr
 - [AI product design](https://handoffcoaching.com/ai-product.html): services for AI product teams, recent work and the review request form
 - [About Handoff AI Coaching](https://handoffcoaching.com/about-handoff-ai-coaching.html): facts about the business
 - [2Crew](https://2crew.ai/): the plugin for Claude, on its own website
-- [Terms and refunds](https://handoffcoaching.com/terms.html)
 - [Privacy](https://handoffcoaching.com/privacy.html)
 - [Facebook](https://www.facebook.com/Handoff.AI.Coaching/)
 - [Nextdoor](https://nextdoor.com/page/handoff-ai-coaching-sebastopol-ca/)
